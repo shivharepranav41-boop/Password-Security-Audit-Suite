@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password Security Audit Suite</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div class="brand">🔐 Password Security Audit Suite</div><span>Defensive cybersecurity lab</span></header>
+<main>
+<section class="hero"><p class="eyebrow">UNIFIED MENTOR • PYTHON PROJECT</p><h1>Password Security<br>Audit Suite</h1>
+<p>Assess password quality, learn about secure hashing, test password policies and create a security audit report using sample data.</p>
+<div class="notice">Privacy-first demo: use fictional sample text only. This tool does not extract system credentials, crack hashes or attempt logins.</div></section>
+<nav><a href="#analyzer">Analyzer</a><a href="#hash">Hash lab</a><a href="#policy">Policy tests</a><a href="#risk">Risk estimate</a><a href="#report">Report</a></nav>
+<section class="panel" id="analyzer"><div class="section-head"><div><p class="eyebrow">MODULE 01</p><h2>Password Strength Analyzer</h2></div><span class="tag">Live analysis</span></div>
+<label for="password">Fictional sample password</label><div class="input-row"><input id="password" type="password" maxlength="256" placeholder="Enter a sample (do not use a real password)"><button class="secondary" id="toggle">Show</button></div>
+<button id="analyze">Analyze password</button><div id="analysis" class="result muted">Your assessment will appear here.</div></section>
+<section class="panel" id="hash"><div class="section-head"><div><p class="eyebrow">MODULE 02</p><h2>Hashing Demonstration</h2></div><span class="tag">Synthetic data only</span></div>
+<label for="sample">Demo text to hash</label><input id="sample" maxlength="500" placeholder="Example: training-demo-123">
+<button id="hashBtn">Generate sample hashes</button><div id="hashResult" class="result muted">SHA-256, SHA-512 and MD5 educational fingerprints will appear here.</div></section>
+<section class="panel" id="policy"><div class="section-head"><div><p class="eyebrow">MODULE 03</p><h2>Password Policy Test Cases</h2></div><span class="tag">Defensive checks</span></div>
+<p class="sub">A safe checklist for validating an organisation's password policy. These are scenarios, not a password wordlist.</p><button class="secondary" id="policyBtn">Load policy test cases</button><div id="policyResult" class="result muted">Select the button to load test cases.</div></section>
+<section class="panel" id="risk"><div class="section-head"><div><p class="eyebrow">MODULE 04</p><h2>Theoretical Risk Estimator</h2></div><span class="tag">No guessing performed</span></div>
+<p class="sub">Shows the approximate search-space size derived from the sample's estimated entropy. It does not run brute force or generate guesses.</p><button id="riskBtn">Estimate sample risk</button><div id="riskResult" class="result muted">Analyze a sample password first.</div></section>
+<section class="panel" id="report"><div class="section-head"><div><p class="eyebrow">MODULE 05</p><h2>Security Audit Report</h2></div><span class="tag">JSON export</span></div>
+<p class="sub">Download the assessment, policy scenarios and defensive recommendations as a JSON report.</p><button id="reportBtn">Download audit report</button><div id="reportStatus" class="muted"></div></section>
+<footer>Built with Python + Flask • Local demo • Do not enter real credentials</footer>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
